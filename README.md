@@ -1,8 +1,3 @@
-/workspace/H-c-t-v-ng1$ /bin/bash -lc 'pwd && rg --files | head -n 50'
-/workspace/H-c-t-v-ng1
-README.md
-/workspace/H-c-t-v-ng1$ /bin/bash -lc 'find .. -name AGENTS.md -print'
-/workspace/H-c-t-v-ng1$ /bin/bash -lc 'cat > index.html <<'"'"'EOF'"'"'
 <!doctype html>
 <html lang="vi">
   <head>
